@@ -1,0 +1,10 @@
+Safe,Tier,Owner,LastReview
+T0-DomainAdmins,0,Identity team,2026-10-01
+T0-Cloud,0,Identity team,2026-11-16
+T1-WindowsServers,1,Infrastructure team,2026-06-22
+T1-Plant,1,Plant IT,2026-11-02
+T1-Linux,1,Infrastructure team,2026-12-01
+T1-Network,1,Network team,2026-09-01
+T1-Databases,1,Database team,2026-11-20
+T1-Applications,1,Application owners,
+T1-Vendors,1,Supplier management,2026-10-12

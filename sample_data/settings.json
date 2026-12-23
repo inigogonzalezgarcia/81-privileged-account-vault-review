@@ -1,0 +1,28 @@
+{
+  "organisation": "Adventure Works",
+  "review": "2026-12-23 09:00",
+  "rotation_days": 30,
+  "failed_days": 3,
+  "dormant_days": 90,
+  "review_days": 90,
+  "checkout_days": 30,
+  "max_retrievers": 5,
+  "breakglass_test_days": 90,
+  "laps_days": 30,
+  "password_days": 365,
+  "allowed_local_admins": [
+    "Administrator",
+    "LAPS-Admin",
+    "WKS-Admins"
+  ],
+  "score_amber": 90.0,
+  "score_red": 75.0,
+  "previous_score": 51.5,
+  "owners": {
+    "pam": "PAM team",
+    "identity": "Identity team",
+    "owners": "Account owners",
+    "workplace": "Workplace engineering",
+    "safe": "Safe owners"
+  }
+}
